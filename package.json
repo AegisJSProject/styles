@@ -91,7 +91,7 @@
     "@shgysk8zer0/importmap": "^1.10.1",
     "eslint": "^10.5.0",
     "http-server": "^14.1.1",
-    "rollup": "^4.62.0"
+    "rollup": "^5.1.0"
   },
   "dependencies": {
     "@aegisjsproject/parsers": "^0.2.0"
